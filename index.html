@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Portfolio | Dynamic Canvas</title>
+    <meta name="description" content="An award-winning interactive portfolio for artists.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Three.js Canvas Container -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+
+    <header>
+        <div class="logo">ARTIST<span>.</span></div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#featured-artwork">Featured</a></li>
+                <li><a href="#portfolio">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-btn">Menu</div>
+    </header>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section id="hero">
+                <div class="hero-content">
+                    <h1 class="reveal-text">DIGITAL <br><span>CANVAS</span></h1>
+                    <p class="subtitle reveal-text delay">Exploring the intersection of art, motion, and technology.</p>
+                    <div class="scroll-indicator">
+                        <div class="mouse">
+                            <div class="wheel"></div>
+                        </div>
+                        <span>Scroll</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="featured-artwork" class="horizontal-scroll">
+                <div class="featured-container">
+                    <div class="featured-text">
+                        <h2>LATEST<br>EXHIBITION</h2>
+                        <p>A collection of fluid, transient moments captured in digital form. Move your cursor to interact with the environment.</p>
+                    </div>
+                    <div class="featured-image img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Abstract Art 1">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <div class="featured-image img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1574169208507-84376144848b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Abstract Art 2">
+                        <div class="img-overlay"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="portfolio">
+                <div class="section-header">
+                    <h2>SELECTED <span>WORKS</span></h2>
+                </div>
+                <div class="masonry-gallery">
+                    <div class="gallery-item large img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Art 3">
+                        <div class="item-info"><h3>Fluid Dynamics</h3><p>2026</p></div>
+                    </div>
+                    <div class="gallery-item img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1573521193826-58c7dc2e13e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Art 4">
+                        <div class="item-info"><h3>Chromatic Shift</h3><p>2025</p></div>
+                    </div>
+                    <div class="gallery-item img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Art 5">
+                        <div class="item-info"><h3>Neon Pulse</h3><p>2025</p></div>
+                    </div>
+                    <div class="gallery-item wide img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Art 6">
+                        <div class="item-info"><h3>Rainstorm</h3><p>2024</p></div>
+                    </div>
+                    <div class="gallery-item img-hover-lift">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Art 7">
+                        <div class="item-info"><h3>Void</h3><p>2024</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="process">
+                <div class="process-wrapper">
+                    <h2>THE <span>PROCESS</span></h2>
+                    <div class="process-steps">
+                        <div class="step">
+                            <h3>01. Conceptualize</h3>
+                            <p>Every piece starts as an abstract thought, shaped by emotion and digital noise.</p>
+                        </div>
+                        <div class="step">
+                            <h3>02. Generate</h3>
+                            <p>Using algorithms and shaders to breathe life into static pixels.</p>
+                        </div>
+                        <div class="step">
+                            <h3>03. Refine</h3>
+                            <p>Curating lighting, textures, and fluid parameters for the perfect still.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>BEYOND THE <br><span>CANVAS</span></h2>
+                        <p>I am a digital artist bridging the gap between traditional painting and generative code. My work explores fluid motion, vivid pigmentation, and atmospheric depth.</p>
+                        <a href="#contact" class="btn">Get in touch</a>
+                    </div>
+                    <div class="about-image img-hover-lift">
+                         <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Artist Studio">
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>LET'S <br>COLLABORATE</h2>
+                <a href="mailto:hello@artist.com" class="contact-email">hello@artist.com</a>
+                <div class="socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Behance</a>
+                </div>
+            </section>
+
+            <footer>
+                <p>&copy; 2026 Artist Portfolio. All rights reserved.</p>
+                <div class="footer-note">Experience best viewed on desktop.</div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
